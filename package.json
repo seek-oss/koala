@@ -57,7 +57,7 @@
     "@types/supertest": "7.2.0",
     "hot-shots": "14.2.0",
     "koa": "3.2.0",
-    "skuba": "16.4.2",
+    "skuba": "16.5.0",
     "supertest": "7.2.2"
   },
   "peerDependencies": {
